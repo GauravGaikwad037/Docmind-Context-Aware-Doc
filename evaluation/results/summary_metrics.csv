@@ -1,0 +1,5 @@
+K,mean_precision_at_k,mean_recall_at_k,mrr,mean_correctness,mean_faithfulness,attribution_rate,mean_latency_sec
+1,0.9,0.85,0.9,0.7,0.8,1.0,7.034
+3,0.7667,1.0,0.95,0.9,0.9,1.0,7.549
+5,0.68,1.0,0.95,0.8,0.8,0.9,9.114
+8,0.68,1.0,0.95,0.9,0.9,0.8,9.234
