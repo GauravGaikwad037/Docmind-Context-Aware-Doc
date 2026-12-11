@@ -328,3 +328,5 @@ Add-Content -Path .gitignore -Value "`nstatic/assets/emojis/"
 static/assets/emojis/
 static/assets/welcome.mp4
 static/sql.js/
+
+.webui_secret_key

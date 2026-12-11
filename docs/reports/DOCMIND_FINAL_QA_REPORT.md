@@ -22,7 +22,7 @@ Every feature in Phase 3 was tested using direct execution against the live runn
 | :--- | :--- | :---: | :--- | :---: | :---: |
 | **3.1 Authentication** | Invalid Login Handling | **PASS** | HTTP 400: `{"detail": "The email or password provided is incorrect. Please check for typos and try logging in again."}` | None | N/A |
 | **3.1 Authentication** | Unauthenticated Rejection | **PASS** | HTTP 401 Unauthorized for `/api/v1/auths/` without valid bearer token | None | N/A |
-| **3.1 Authentication** | Session Token & User Retrieval | **PASS** | HTTP 200: User `yash`, email `yashgadhave7890@gmail.com`, role `admin` authenticated successfully | None | N/A |
+| **3.1 Authentication** | Session Token & User Retrieval | **PASS** | HTTP 200: User `yash`, email `admin@example.com`, role `admin` authenticated successfully | None | N/A |
 | **3.1 Authentication** | Session Persistence | **PASS** | Token persistence validated across repeated authenticated requests | None | N/A |
 | **3.1 Authentication** | Password Reset Capability | **NOT APPLICABLE** | SMTP mail server not configured in local environment; API endpoint handled gracefully | None | N/A |
 | **3.2 Home & Config** | DocMind System Name | **PASS** | `GET /api/config` returns `{"name": "DocMind", "version": "0.11.4"}` | None | N/A |
