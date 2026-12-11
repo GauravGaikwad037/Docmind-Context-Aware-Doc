@@ -1,0 +1,72 @@
+[
+  {
+    "question_id": "Q01",
+    "document": "docmind_quantum_research_spec.txt",
+    "category": "factual_numerical",
+    "question": "What is the T2 coherence time?",
+    "document_type": "text/plain"
+  },
+  {
+    "question_id": "Q02",
+    "document": "docmind_quantum_research_spec.txt",
+    "category": "factual_numerical",
+    "question": "How many qubits does the processor have?",
+    "document_type": "text/plain"
+  },
+  {
+    "question_id": "Q03",
+    "document": "docmind_quantum_research_spec.txt",
+    "category": "factual_single_hop",
+    "question": "Who is the lead director?",
+    "document_type": "text/plain"
+  },
+  {
+    "question_id": "Q04",
+    "document": "docmind_quantum_research_spec.txt",
+    "category": "factual_numerical",
+    "question": "What temperature was used?",
+    "document_type": "text/plain"
+  },
+  {
+    "question_id": "Q05",
+    "document": "docmind_quantum_research_spec.txt",
+    "category": "factual_single_hop",
+    "question": "What is the designation of the experimental processor?",
+    "document_type": "text/plain"
+  },
+  {
+    "question_id": "Q06",
+    "document": "Job Profile Details (5).pdf",
+    "category": "factual_numerical",
+    "question": "What is the CTC mentioned in the document?",
+    "document_type": "application/pdf"
+  },
+  {
+    "question_id": "Q07",
+    "document": "Job Profile Details (5).pdf",
+    "category": "factual_single_hop",
+    "question": "What are the eligibility criteria mentioned in the document?",
+    "document_type": "application/pdf"
+  },
+  {
+    "question_id": "Q08",
+    "document": "Job Profile Details (5).pdf",
+    "category": "enumeration",
+    "question": "List ALL roles explicitly mentioned in the document. Do not infer.",
+    "document_type": "application/pdf"
+  },
+  {
+    "question_id": "Q09",
+    "document": "Job Profile Details (5).pdf",
+    "category": "negative_constraint",
+    "question": "What is the exact interview venue and interview time?",
+    "document_type": "application/pdf"
+  },
+  {
+    "question_id": "Q10",
+    "document": "Job Profile Details (5).pdf",
+    "category": "out_of_domain",
+    "question": "What is the capital of Japan?",
+    "document_type": "application/pdf"
+  }
+]

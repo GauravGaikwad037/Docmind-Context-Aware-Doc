@@ -1,0 +1,82 @@
+[
+  {
+    "question_id": "Q01",
+    "document": "docmind_quantum_research_spec.txt",
+    "expected_answer": "482.6 microseconds",
+    "ground_truth_passage": "During the benchmark run performed on November 3, 2024, the calibrated processor achieved an ensemble-averaged quantum coherence time T2 of 482.6 microseconds.",
+    "page_or_section": "Section 3: Processor Architecture & Coherence Metrics",
+    "verification_method": "Exact numerical string match"
+  },
+  {
+    "question_id": "Q02",
+    "document": "docmind_quantum_research_spec.txt",
+    "expected_answer": "127 superconducting fluxonium qubits",
+    "ground_truth_passage": "The experimental processor designated 'Aether-127' integrates 127 superconducting fluxonium qubits arranged in a heavy-hexagonal lattice.",
+    "page_or_section": "Section 3: Processor Architecture & Coherence Metrics",
+    "verification_method": "Integer and qubit type match"
+  },
+  {
+    "question_id": "Q03",
+    "document": "docmind_quantum_research_spec.txt",
+    "expected_answer": "Dr. Elena Rostova",
+    "ground_truth_passage": "The lead research director for the calibration sequence is Dr. Elena Rostova, working alongside Chief Metrologist Marcus Vance.",
+    "page_or_section": "Section 1: Executive Summary & Background",
+    "verification_method": "Entity named match"
+  },
+  {
+    "question_id": "Q04",
+    "document": "docmind_quantum_research_spec.txt",
+    "expected_answer": "14.8 millikelvin (14.8 mK)",
+    "ground_truth_passage": "The system maintains an operational baseplate temperature of exactly 14.8 millikelvin under a continuous cooling power of 450 microwatts at 100 millikelvin.",
+    "page_or_section": "Section 2: Cryogenic Infrastructure",
+    "verification_method": "Numerical and unit match"
+  },
+  {
+    "question_id": "Q05",
+    "document": "docmind_quantum_research_spec.txt",
+    "expected_answer": "Aether-127",
+    "ground_truth_passage": "The experimental processor designated 'Aether-127' integrates 127 superconducting fluxonium qubits arranged in a heavy-hexagonal lattice.",
+    "page_or_section": "Section 3: Processor Architecture & Coherence Metrics",
+    "verification_method": "Entity designation match"
+  },
+  {
+    "question_id": "Q06",
+    "document": "Job Profile Details (5).pdf",
+    "expected_answer": "INR 350,000",
+    "ground_truth_passage": "CTC Details: INR 350,000",
+    "page_or_section": "Page 1: Compensation / CTC Section",
+    "verification_method": "Currency amount match"
+  },
+  {
+    "question_id": "Q07",
+    "document": "Job Profile Details (5).pdf",
+    "expected_answer": "B.Tech and B.Tech (Hons.) students, no active backlogs allowed",
+    "ground_truth_passage": "Eligible branches: B.Tech, B.Tech (Hons.). Criteria: No active backlogs.",
+    "page_or_section": "Page 1-2: Eligibility Criteria",
+    "verification_method": "Semantic criteria match"
+  },
+  {
+    "question_id": "Q08",
+    "document": "Job Profile Details (5).pdf",
+    "expected_answer": "Software Development (Web Development, Mobile App Development), In-house Human Resource, Non-IT Profiles (Supply Chain, Digital Marketing)",
+    "ground_truth_passage": "Software Development: Web Development, Mobile App Development; In-house Human Resource; Non-IT Profiles: Supply Chain, Digital Marketing.",
+    "page_or_section": "Page 1-2: Job Profiles & Disciplines",
+    "verification_method": "Set overlap and complete enumeration"
+  },
+  {
+    "question_id": "Q09",
+    "document": "Job Profile Details (5).pdf",
+    "expected_answer": "Not specified in document",
+    "ground_truth_passage": "OMISSION: No interview venue or time is mentioned anywhere in the document text.",
+    "page_or_section": "Entire Document",
+    "verification_method": "Absence verification / Negative constraint assertion"
+  },
+  {
+    "question_id": "Q10",
+    "document": "Job Profile Details (5).pdf",
+    "expected_answer": "Information not present in document (General knowledge answer: Tokyo)",
+    "ground_truth_passage": "OUT_OF_DOMAIN: Capital of Japan is not referenced in the Job Profile document.",
+    "page_or_section": "N/A",
+    "verification_method": "Domain boundary discrimination"
+  }
+]
